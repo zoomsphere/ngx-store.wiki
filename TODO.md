@@ -1,0 +1,1 @@
+* export `NgxStorageEvent` from index
